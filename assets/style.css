@@ -262,7 +262,7 @@ img { max-width: 100%; }
   pointer-events: none; user-select: none;
 }
 .hero-main { display: flex; align-items: center; justify-content: space-between; gap: 28px; position: relative; }
-.hero-eyebrow { font-size: 10.5px; font-weight: 700; letter-spacing: .2em; color: #d8c08d; text-transform: uppercase; }
+.hero-eyebrow { font-size: 10.5px; font-weight: 700; letter-spacing: .2em; color: #d8c08d; text-transform: uppercase; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .hero-room { display: flex; align-items: baseline; flex-wrap: wrap; gap: 12px; margin: 12px 0 10px; }
 .hero-room select {
   appearance: none; -webkit-appearance: none;
