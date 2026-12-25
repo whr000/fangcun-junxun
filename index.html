@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#2b3522">
+  <title>方寸 · 军训内务检查</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div id="loginRoot" class="login-root" hidden></div>
+
+  <div class="app-shell" id="appShell" hidden>
+    <aside class="sidebar">
+      <a class="brand" href="#student" aria-label="方寸 首页">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none">
+            <rect x="2" y="2" width="36" height="36" rx="11" stroke="currentColor" stroke-width="2"/>
+            <path d="M9 14h22M9 20h22M9 26h22" stroke="currentColor" stroke-width="1.4" opacity=".45"/>
+            <path d="M20 7l3.2 8.6 8.8.2-7 5.4 2.6 8.6L20 24.9 12.4 29.8l2.6-8.6-7-5.4 8.8-.2L20 7z" fill="currentColor" opacity=".92"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>方寸</strong>
+          <small>军训内务检查</small>
+        </span>
+      </a>
+
+      <nav class="side-nav" id="sideNav" aria-label="主导航"></nav>
+
+      <div class="side-foot">
+        <p class="side-quote">“一屋不扫，何以扫天下。”</p>
+        <p class="side-meta">2026 军训 · 内务检查</p>
+        <button class="link-btn" id="resetBtn" type="button">恢复示例数据</button>
+      </div>
+    </aside>
+
+    <div class="main-col">
+      <header class="topbar">
+        <div class="topbar-left">
+          <a class="brand brand-mobile" href="#student" aria-label="方寸 首页">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none">
+                <rect x="2" y="2" width="36" height="36" rx="11" stroke="currentColor" stroke-width="2"/>
+                <path d="M20 7l3.2 8.6 8.8.2-7 5.4 2.6 8.6L20 24.9 12.4 29.8l2.6-8.6-7-5.4 8.8-.2L20 7z" fill="currentColor" opacity=".92"/>
+              </svg>
+            </span>
+            <span class="brand-text"><strong>方寸</strong><small>军训内务检查</small></span>
+          </a>
+          <div class="crumb" id="crumb">我的内务</div>
+        </div>
+        <div class="topbar-right">
+          <div class="account-chip" id="accountChip"></div>
+        </div>
+      </header>
+
+      <main id="main"></main>
+
+      <footer class="page-foot">
+        前端演示版 · 连队账号、学生账号、记录与照片保存在本机浏览器中，仅用于课程展示
+      </footer>
+    </div>
+
+    <nav class="bottom-nav" id="bottomNav" aria-label="底部导航"></nav>
+  </div>
+
+  <div class="modal-root" id="modalRoot" hidden></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <input type="file" id="fileInput" accept="image/*" multiple hidden>
+
+  <script src="assets/rules.js"></script>
+  <script src="assets/seed.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
